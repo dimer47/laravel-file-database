@@ -1,0 +1,54 @@
+{
+    "name": "dimer47/laravel-file-database",
+    "version": "1.0.0",
+    "description": "A lightweight Laravel package that turns JSON or XML files into a fully queryable, read-only RESTful API. Ideal for projects that need to expose structured data without relying on a traditional SQL database.",
+    "autoload": {
+        "psr-4": {
+            "Dimer47\\LaravelFileDatabase\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dimer47",
+            "email": "iachi.dimitri@gmail.com"
+        }
+    ],
+    "type": "library",
+    "license": "MIT",
+    "autoload-dev": {
+        "psr-4": {
+            "Dimer47\\LaravelFileDatabase\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "laravel/framework": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "laravel/pint": "^1.22",
+        "ext-simplexml": "*",
+        "ext-libxml": "*"
+    },
+    "require-dev": {
+        "pestphp/pest": "^2.36",
+        "pestphp/pest-plugin-watch": "^2.1",
+        "mockery/mockery": "^1.6"
+    },
+    "scripts": {
+        "test": "docker compose run --rm laravel.test ./vendor/bin/pest"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Dimer47\\LaravelFileDatabase\\Providers\\FileDatabaseServiceProvider"
+            ],
+            "aliases": {
+                "FileDatabase": "Dimer47\\LaravelFileDatabase\\Facades\\FileDatabase"
+            }
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}

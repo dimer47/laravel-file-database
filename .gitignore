@@ -1,0 +1,59 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Laravel
+/bootstrap/cache/*
+/storage/logs/*
+/storage/framework/views/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+
+# Composer
+/vendor
+/composer.lock
+
+# Mac OS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VSCode
+.vscode
+.vscode/*
+.vscode/*/*
+.vscode/*/*/*
+.vscode/*/*/*/*
+.vscode/*/*/*/*/*
+
+# JetBrains ALL
+.idea
+.idea/*
+.idea/*/*
+.idea/*/*/*
+.idea/*/*/*/*
+.idea/*/*/*/*/*
