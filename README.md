@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Un système de **base de données en lecture seule** basé sur des **fichiers JSON ou XML**, exposé via une API REST puissante et flexible pour Laravel.
+Un système de **base de données en lecture seule** basé sur des **fichiers JSON ou XML**, exposé via une API REST simple et flexible pour Laravel.
 
 > ⚠️ **Statut : Bêta**  
 > Ce projet est actuellement en version beta. Des développements sont en cours pour améliorer les performances, la stabilité et ajouter de nouvelles fonctionnalités. Nous recommandons de ne pas l'utiliser en production pour le moment.
