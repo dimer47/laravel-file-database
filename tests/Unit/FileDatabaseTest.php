@@ -1048,3 +1048,22 @@ test('getFilePath returns correct path', function () {
     $result = $mock->getFilePath('test.json');
     expect($result)->toBe('/fake/path/test.json');
 });
+
+test('_limit sans _offset part du début sans avertissement de dépréciation', function () {
+    // Sans _offset, l'offset valait null : array_slice() émettait une
+    // dépréciation (PHP 8.1+). L'offset part désormais de 0.
+    set_error_handler(function (int $errno, string $errstr) {
+        throw new ErrorException($errstr, 0, $errno);
+    }, E_DEPRECATED);
+
+    try {
+        $this->request->merge(['_limit' => '2']);
+        $result = $this->fileDatabase->query($this->request, 'users');
+    } finally {
+        restore_error_handler();
+    }
+
+    expect($result['status'])->toBe(200)
+        ->and($result['data'])->toHaveCount(2)
+        ->and($result['data'][0]['id'])->toBe(1);
+});
