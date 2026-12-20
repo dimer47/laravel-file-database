@@ -338,7 +338,7 @@ abstract class FileDatabase
     private function applyLimits(Collection $collection, $queryParams): Collection
     {
         if (! is_null($queryParams['limit'])) {
-            return $collection->slice($queryParams['offset'], $queryParams['limit']);
+            return $collection->slice($queryParams['offset'] ?? 0, $queryParams['limit']);
         } elseif (! is_null($queryParams['per_page'])) {
             $queryParams['page'] = $queryParams['page'] ?? 1;
             $offset = ($queryParams['page'] - 1) * $queryParams['per_page'];
