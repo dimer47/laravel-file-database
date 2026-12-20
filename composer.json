@@ -1,6 +1,5 @@
 {
     "name": "dimer47/laravel-file-database",
-    "version": "1.0.0",
     "description": "A lightweight Laravel package that turns JSON or XML files into a fully queryable, read-only RESTful API. Ideal for projects that need to expose structured data without relying on a traditional SQL database.",
     "autoload": {
         "psr-4": {
